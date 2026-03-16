@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="membres .css">
+    <title>Présentation de l'équipe</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #eef2f7; 
+            color: #444; 
+            /* Nampiana padding-top mba tsy ho takon'ny header ny contenu */
+            padding-top: 150px; 
+        }
+        
+        /* HEADER LASA FIXED */
+        header { 
+            text-align: center; 
+            padding: 20px; 
+            background: rgba(255, 255, 255, 0.95); /* Somary mangarahara kely */
+            border-bottom: 3px solid #00a8ff;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 { color: #222; margin: 5px 0; font-size: 1.8em; }
+        .subtitle { color: #00a8ff; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9em; }
+        
+        .equipe-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .membre-card {
+            background: white;
+            width: 320px; /* Natao ngeza kely koa ny card */
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #dcdde1;
+        }
+
+        .membre-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border-color: #00a8ff;
+        }
+
+        /* SARY NATAO NGEZA KOKOA */
+        .membre-card img {
+            border-radius: 50%; 
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid #f0f2f5;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            /* Habehiben'ny sary */
+            width: 220px; 
+            height: 220px;
+        }
+
+        .membre-card:hover img {
+            transform: scale(1.1); 
+        }
+
+        .membre-card h3 { font-size: 1.2em; color: #2f3640; margin: 15px 0; }
+        .info { font-size: 0.95em; color: #7f8c8d; line-height: 1.5; }
+
+        .description-projet {
+            max-width: 900px;
+            margin: 20px auto 50px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            line-height: 1.8;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .btn-retour {
+            display: inline-block;
+            text-decoration: none;
+            background: #00a8ff;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 168, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-retour:hover {
+            background: #0097e6;
+            transform: scale(1.05);
+        }
+        
+        footer { 
+            text-align: center; 
+            padding: 30px; 
+            background: white; 
+            color: #95a5a6; 
+            border-top: 1px solid #dcdde1;
+        }
+    </style>
+</head>    
+
+<body>
+
+    <header>
+        <span class="subtitle">Voici notre membre du groupe</span>
+        <h1>Présentation de notre équipe</h1>
+    </header>    
+
+    <main class="equipe-container">
+        <section class="membre-card">
+            <!-- Nesorina ny width/height teo amin'ny img fa ny CSS no mitantana azy -->
+            <img src="to.jpg" alt="to.com ">
+            <h3>RASAMIMANANA Toavina Thierry</h3>
+            <p class="info"><strong>Numéro :</strong> 49</p>
+            <p class="info">Section B - 1ère année<br>Informatique</p>
+        </section>
+        
+        <section class="membre-card">
+            <img src="ma.jpg" alt="ma.com">
+            <h3>RAZAFIMAMONJY Yasmaia Sarobidy</h3>
+            <p class="info"><strong>Numéro :</strong> 56</p>
+            <p class="info">Section B - 1ère année<br>Informatique</p>
+        </section>
+        
+        <section class="membre-card">
+            <img src="lu.jpg" alt="lu.com">
+            <h3>RAZAFIMAHAZO Andrianantenaina Mamisoa LUTUCIA</h3>
+            <p class="info"><strong>Numéro :</strong> 54</p>
+            <p class="info">Section B - 1ère année<br>Informatique</p>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>&copy; Copyright</p>
+    </footer>
+
+</body> 
+</html>
